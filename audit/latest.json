@@ -2,9 +2,9 @@
   "schema_version": 1,
   "kind": "adverserial-enclave-watchdog-audit",
   "auditor": "adverserial.ai",
-  "seq": 10,
-  "timestamp": "2026-12-31T01:59:33.139320257Z",
-  "prev_entry_sha256": "d0af26f5bae68c639e3423e799fdcc12d6e71127fc413439d59088bd0aaebe38",
+  "seq": 11,
+  "timestamp": "2026-12-31T09:14:09.972884252Z",
+  "prev_entry_sha256": "4ec1e787417a7fdfe667c61af1ea96bbd6d4ae182cbb747c5f93e41fb60aeaa5",
   "verdict": "VERIFIED",
   "policy_sha256": "e593da307095beba03cbc94ad4647e62d8654ee6de3d9399f5bc643c6f81fb8a",
   "cvm_gateway": {
@@ -33,7 +33,7 @@
   "gpu_enclave_keyset_sha256": "sha256:5511f909b8935872604c8a630a1249407e05023048f4ea6e50db82189d837841",
   "models_verified": 3,
   "models_total": 3,
-  "earliest_session_expires_at": "2026-12-31T02:01:12Z",
+  "earliest_session_expires_at": "2026-12-31T09:24:46Z",
   "models": [
     {
       "model": "adverserial/cyberseek",
@@ -64,7 +64,7 @@
       "kms_root_ca_sha256s": [
         "ad45c1a88830d1b1c95ee6dc3df480860c91fb51024f796e42df0beb61c49c67"
       ],
-      "earliest_session_expires_at": "2026-12-31T02:24:43Z",
+      "earliest_session_expires_at": "2026-12-31T09:24:46Z",
       "drifts": []
     },
     {
@@ -94,7 +94,7 @@
       "kms_root_ca_sha256s": [
         "ad45c1a88830d1b1c95ee6dc3df480860c91fb51024f796e42df0beb61c49c67"
       ],
-      "earliest_session_expires_at": "2026-12-31T02:39:11Z",
+      "earliest_session_expires_at": "2026-12-31T09:39:15Z",
       "drifts": []
     },
     {
@@ -126,9 +126,9 @@
       "kms_root_ca_sha256s": [
         "ad45c1a88830d1b1c95ee6dc3df480860c91fb51024f796e42df0beb61c49c67"
       ],
-      "earliest_session_expires_at": "2026-12-31T02:01:12Z",
+      "earliest_session_expires_at": "2026-12-31T09:30:13Z",
       "drifts": []
     }
   ],
-  "entry_sha256": "4ec1e787417a7fdfe667c61af1ea96bbd6d4ae182cbb747c5f93e41fb60aeaa5"
+  "entry_sha256": "4f520ed448b09296a5164b4dc568e62090bf3aae8adc6dabe59e2fe75a06cd56"
 }
