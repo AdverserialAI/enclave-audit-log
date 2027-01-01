@@ -2,10 +2,10 @@
   "schema_version": 1,
   "kind": "adverserial-enclave-watchdog-audit",
   "auditor": "adverserial.ai",
-  "seq": 13,
-  "timestamp": "2026-12-31T22:43:16.102717273Z",
-  "prev_entry_sha256": "f1edd3558eb723281d6f2d28309280774f173d680162a2cfd339f7cc6cc968f5",
-  "verdict": "VERIFIED",
+  "seq": 14,
+  "timestamp": "2027-01-01T03:18:39.582637767Z",
+  "prev_entry_sha256": "cbc28ae634b73921755db38dfe7f7f2433dcc07f7605ce2f825c3c8f9ae41804",
+  "verdict": "DRIFT_DETECTED",
   "policy_sha256": "e593da307095beba03cbc94ad4647e62d8654ee6de3d9399f5bc643c6f81fb8a",
   "cvm_gateway": {
     "endpoint": "https://api.adverserial.ai",
@@ -31,41 +31,50 @@
   },
   "gpu_enclave_gateway_verdict": "VERIFIED",
   "gpu_enclave_keyset_sha256": "sha256:5511f909b8935872604c8a630a1249407e05023048f4ea6e50db82189d837841",
-  "models_verified": 3,
+  "models_verified": 2,
   "models_total": 3,
-  "earliest_session_expires_at": "2026-12-31T22:51:42Z",
+  "earliest_session_expires_at": "2027-01-01T03:25:03Z",
   "models": [
     {
       "model": "adverserial/cyberseek",
-      "ok": true,
-      "drift_detected": false,
+      "ok": false,
+      "drift_detected": true,
       "verified_sessions": 2,
-      "total_sessions": 2,
+      "total_sessions": 3,
       "tee_attested": "hardware_proven",
       "gpu_attested": "hardware_proven",
       "tcb_status": "UpToDate",
-      "gpu_cc_mode": "on",
+      "gpu_cc_mode": "ppcie",
       "hotplug_off": true,
       "tdx_debug_mode": false,
       "production_os_image": true,
-      "num_gpus": 2,
+      "num_gpus": 8,
       "num_nvswitches": 0,
       "compose_hashes": [
         "6b5511ff3f7ab257ec52944dfe8bc1045bcaa333675059f8b4014501791debe8",
-        "7c2124643ed327218609826ea9f424ad54519c99b7ba0dd76ccf22befed940aa"
+        "7c2124643ed327218609826ea9f424ad54519c99b7ba0dd76ccf22befed940aa",
+        "7d19408e6c7ca401798d281c28835e1c1c87554a35148e7f699539cefad09dcc"
       ],
       "app_ids": [
+        "47756cd14d8fe8e7f2d11672491ce5711e076b7b",
         "b8a4e3ed9324782a1327184c47049609ba4a6cd6",
         "ebbcb267d1f3a6bc74ac0b63da344194a187da43"
       ],
       "os_image_hashes": [
+        "ab7d37e4c0b16cad5131c564787ff17c68d7fa4581d05e1ab1ccbda4d9da77e0",
         "e6cd2f2dad00b90830f6e4b647d98056e580590adbf70b3449830c6e69de7ca5"
       ],
       "kms_root_ca_sha256s": [
         "ad45c1a88830d1b1c95ee6dc3df480860c91fb51024f796e42df0beb61c49c67"
       ],
-      "earliest_session_expires_at": "2026-12-31T22:51:42Z",
-      "drifts": []
+      "earliest_session_expires_at": "2027-01-01T03:25:03Z",
+      "drifts": [
+        "compose_hash changed: 7d19408e6c7ca401798d281c28835e1c1c87554a35148e7f699539cefad09dcc",
+        "app_id changed: 47756cd14d8fe8e7f2d11672491ce5711e076b7b",
+        "os_image_hash changed: ab7d37e4c0b16cad5131c564787ff17c68d7fa4581d05e1ab1ccbda4d9da77e0",
+        "gpu_cc_mode changed: ppcie",
+        "num_nvswitches changed: 4"
+      ]
     },
     {
       "model": "adverserial/cyberglm",
@@ -94,7 +103,7 @@
       "kms_root_ca_sha256s": [
         "ad45c1a88830d1b1c95ee6dc3df480860c91fb51024f796e42df0beb61c49c67"
       ],
-      "earliest_session_expires_at": "2026-12-31T23:39:22Z",
+      "earliest_session_expires_at": "2027-01-01T03:39:23Z",
       "drifts": []
     },
     {
@@ -126,9 +135,9 @@
       "kms_root_ca_sha256s": [
         "ad45c1a88830d1b1c95ee6dc3df480860c91fb51024f796e42df0beb61c49c67"
       ],
-      "earliest_session_expires_at": "2026-12-31T23:01:21Z",
+      "earliest_session_expires_at": "2027-01-01T03:30:16Z",
       "drifts": []
     }
   ],
-  "entry_sha256": "cbc28ae634b73921755db38dfe7f7f2433dcc07f7605ce2f825c3c8f9ae41804"
+  "entry_sha256": "8bff0ddd8f36ff7174b605edbb3caebf97c36fbd3afd7982fe1a487815e65514"
 }
