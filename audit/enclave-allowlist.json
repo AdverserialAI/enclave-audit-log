@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "seq": 1,
+  "published_at": "2027-01-02T11:50:00Z",
+  "gateway_compose_hashes": [
+    "e65a5f54b47a8ed91b52b3c293b45980623dfca9091170efb86fbdacef41c615",
+    "9eb88e1681f6e177beb1fb61835f5d1bc4511970f5450798902df42082e057c6"
+  ],
+  "models": {
+    "adverserial/cyberseek": {
+      "accepted_compose_hashes": [
+        "7c2124643ed327218609826ea9f424ad54519c99b7ba0dd76ccf22befed940aa",
+        "6b5511ff3f7ab257ec52944dfe8bc1045bcaa333675059f8b4014501791debe8"
+      ],
+      "accepted_app_ids": [
+        "b8a4e3ed9324782a1327184c47049609ba4a6cd6",
+        "ebbcb267d1f3a6bc74ac0b63da344194a187da43"
+      ]
+    },
+    "adverserial/cyberglm": {
+      "accepted_compose_hashes": [
+        "493697fa5d4bab6bb0c5adcc180ecc1b646a3e201a91a105a3eb837489a754c4"
+      ],
+      "accepted_app_ids": [
+        "76e3ab15bbe919d7e3080b5fdcb71dcaeac23926"
+      ]
+    },
+    "adverserial/cyberkimi": {
+      "accepted_compose_hashes": [
+        "28fcd1caf2c3288c055dcf495122e65b0250f133d694b71d86bbf258c62bedd3",
+        "9a77341a96d99e57be8d5162ca95766ab650a100372879ea325e0460625144ce"
+      ],
+      "accepted_app_ids": [
+        "66234c2bf04d72f4ad1213436db3753822e7e662",
+        "88671071e5140f9d45ec84d360a37dd5b4281d1d"
+      ]
+    }
+  }
+}
